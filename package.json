@@ -1,0 +1,17 @@
+{
+  "name": "nodebackend",
+  "version": "1.0.0",
+  "description": "a backend in node js for youtube ",
+  "keywords": [
+    "javascript",
+    "node",
+    "mongodb"
+  ],
+  "license": "ISC",
+  "author": "Santosh Sahani",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
